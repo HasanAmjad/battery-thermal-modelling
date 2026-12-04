@@ -26,7 +26,7 @@ What is evaluated
   * Models: physics only, and the trained stage 1 hybrid (weights/hybrid/model.pt).
     The network is never trained, fine-tuned or rescaled on the real data.
 
-Prepare the data once: `python data/download_data.py onori` downloads the 54 processed .mat
+Prepare the data once: `python src/experiments/download_data.py onori` downloads the 54 processed .mat
 files and writes one .npz per test into data/raw/onori_parallel/.
 
 Run:  .venv/bin/python src/experiments/zero_shot_onori.py

@@ -17,11 +17,9 @@ our module thermal network) with effects hidden from the known physics.
 ## Layout
 
 ```
-notebooks/   the six experiments, executed, numbered in run order
-results/     figures and tables of each experiment
-src/         model code (dl4stg/), experiment code (experiments/), configs (configs/)
+notebooks/   the six experiments, executed with all results inline, numbered in run order
+src/         model code (dl4stg/), experiment code and data download (experiments/), configs/
 weights/     trained models, so notebooks 02-06 run without retraining
-data/        download script for the two real datasets
 ```
 
 ## Setup and run
@@ -30,8 +28,8 @@ Python 3.12, CPU only.
 
 ```bash
 python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && pip install -e .
-python data/download_data.py     # real datasets, only for notebook 06
+pip install -r requirements.txt
+python src/experiments/download_data.py     # real datasets, only for notebook 06
 ```
 
 Run the notebooks in order. `01_stage1` also generates the simulated data the others use.

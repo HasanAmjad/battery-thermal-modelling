@@ -5,7 +5,7 @@ operation in a battery module", Zenodo 10.5281/zenodo.17802637 (CC BY 4.0). Thre
 (12.6 V max), K-type thermocouples on each cell (thermal-interface side TIM and insulation side
 ISS; cell 2 has four), ambient on channel 109, without and with a liquid cooling plate
 (0.5, 1, 2 l/min). Tests: CC cycling at 0.33C (11.6 A) and 1C (35 A), EV and bus drive cycles.
-Downloaded and converted with `python data/download_data.py upv` into data/raw/upv_sssb/*.npz.
+Downloaded and converted with `python src/experiments/download_data.py upv` into data/raw/upv_sssb/*.npz.
 
 The documentation gives no cell mass, heat capacity, resistance or cooling coefficient. What is
 used from it: 3 cells in series (a row of 3 in the graph), the C-rate currents (35 A = 1C, so the

@@ -1,13 +1,13 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
-build/
 .venv/
 .ipynb_checkpoints/
 .DS_Store
 
-# data is downloaded (data/download_data.py) or simulated by the notebooks
-data/raw/
-data/processed/
+# generated when the notebooks run
+data/
+results/
 weights/notebook_runs/
+weights/uneven_finetune_*/
 *.part

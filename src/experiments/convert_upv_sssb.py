@@ -2,9 +2,9 @@
 
 Thermal: t_T (unix s), T (n, channels), ch (channel ids). Electrical: t_E, I, V, Iel, Ips.
 Needs openpyxl and mat-io (in requirements.txt). Normally called by
-data/download_data.py; by hand:
+src/experiments/download_data.py; by hand:
 
-    python data/convert_upv_sssb.py <unzipped SSSB_Dataset dir> data/raw/upv_sssb [test names]
+    python src/experiments/convert_upv_sssb.py <unzipped SSSB_Dataset dir> data/raw/upv_sssb [test names]
 """
 import csv
 import datetime as dt

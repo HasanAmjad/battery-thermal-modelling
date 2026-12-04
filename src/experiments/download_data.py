@@ -2,8 +2,8 @@
 
 Both are CC BY 4.0. They are not stored in this repository; run this once after cloning:
 
-    python data/download_data.py             # both datasets (~400 MB download)
-    python data/download_data.py onori       # or one of them: onori | upv
+    python src/experiments/download_data.py             # both datasets (~400 MB download)
+    python src/experiments/download_data.py onori       # or one of them: onori | upv
 
 1. onori  Piombo, Fasolato, Heymer, Hidalgo, Faraji Niri, Raimondo, Marco, Onori (2024),
           "Full factorial design of experiments dataset for parallel-connected lithium-ion cells
@@ -14,7 +14,7 @@ Both are CC BY 4.0. They are not stored in this repository; run this once after 
 2. upv    Elkourchi and Mico (2025), "Temperature evolution of Semi-solid state batteries under
           normal operation in a battery module", Zenodo, doi:10.5281/zenodo.17802637.
           Licence CC BY 4.0. We fetch SSSB_Dataset.zip (~93 MB) and write
-          data/raw/upv_sssb/<test>.npz with data/convert_upv_sssb.py.
+          data/raw/upv_sssb/<test>.npz with src/experiments/convert_upv_sssb.py.
 
 Changes made (as CC BY asks us to indicate): only format conversion and selection of columns and
 tests; no values are altered. The original files are kept under data/raw/<name>/source/ unless
@@ -36,7 +36,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data/raw"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
