@@ -1,0 +1,11 @@
+# RQ1 penalty experiment: cooling and conduction known, R unknown.
+# R starts 30% too high (as if from a datasheet) and is trained with the learned term.
+# Question: does the APHYNITY penalty make R return to its true value and the learned term
+# match the reversible heat, while without it the learned term absorbs the R error?
+name: hybrid_unknown_R
+physics: true
+learned: true
+use_graph: true
+learn_physics_params: [R]
+R_init_factor: 1.3
+hidden: 32

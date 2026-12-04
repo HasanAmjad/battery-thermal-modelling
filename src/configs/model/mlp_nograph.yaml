@@ -1,0 +1,5 @@
+name: mlp_nograph
+physics: false
+learned: true
+use_graph: false
+hidden: 64

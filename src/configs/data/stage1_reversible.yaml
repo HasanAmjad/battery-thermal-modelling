@@ -1,0 +1,30 @@
+# Stage 1: reversible heat is the only effect hidden from the known model.
+name: stage1
+hidden_effects: [reversible_heat]
+calibration: data/processed/calibration.json   # written by scripts/01_single_cell.py
+module:
+  k_W_per_K: 0.05          # conduction between touching cells (our choice; ~ cooling hA)
+  # m_cp, R and hA come from the PyBaMM calibration
+dt_s: 10
+sensor_noise_c: 0.1
+seed: 0
+out_dir: data/processed/stage1
+
+splits:
+  train:
+    layouts: [row_6, grid_2x3]
+    conditions:
+      - {kinds: [discharge, charge], c_rates: [0.5, 1.0], t_amb_c: [15, 25, 35]}
+  val:            # same layouts, unseen ambient temperatures
+    layouts: [row_6, grid_2x3]
+    conditions:
+      - {kinds: [discharge], c_rates: [1.0], t_amb_c: [20, 30]}
+      - {kinds: [charge], c_rates: [0.5], t_amb_c: [20]}
+  test_layout:    # unseen layouts, training-like conditions (isolates layout transfer)
+    layouts: [row_8, grid_2x4, grid_3x4]
+    conditions:
+      - {kinds: [discharge, charge], c_rates: [1.0], t_amb_c: [25]}
+  test_full:      # unseen layouts and unseen conditions (2C and drive cycle at 5 and 45 C)
+    layouts: [row_8, grid_2x4, grid_3x4]
+    conditions:
+      - {kinds: [discharge, drive], c_rates: [2.0], t_amb_c: [5, 45]}

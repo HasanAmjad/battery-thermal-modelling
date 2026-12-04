@@ -1,0 +1,29 @@
+# Tested with Python 3.12 on macOS (Apple silicon, CPU). Install with:
+#   pip install -r requirements.txt && pip install -e .
+
+# Core
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+PyYAML==6.0.4
+matplotlib==3.11.2
+pillow==13.0.0
+tqdm==4.70.1
+tabulate==0.10.0
+
+# Simulation
+pybamm==26.11.0.0
+
+# Deep learning
+torch==2.15.0
+torchdiffeq==0.2.5
+
+# Notebooks
+jupyter==1.1.1
+jupyterlab==4.6.6
+ipykernel==7.4.0
+nbconvert==7.17.2
+
+# Real-data conversion (data/download_data.py)
+openpyxl==3.1.5
+mat-io==1.0.2

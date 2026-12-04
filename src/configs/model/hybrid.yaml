@@ -1,0 +1,7 @@
+# Main model: the known heat balance stays fixed (as in the proposal); only f_theta is learned.
+name: hybrid
+physics: true
+learned: true
+use_graph: true
+learn_physics_params: false
+hidden: 32

@@ -1,0 +1,8 @@
+# Ablation (APHYNITY setting): R, hA and k are also trained, starting at the known values.
+# In trial runs they drifted (R fell ~28%) whatever the penalty weight, and transfer got worse.
+name: hybrid_learn_physics
+physics: true
+learned: true
+use_graph: true
+learn_physics_params: true
+hidden: 32

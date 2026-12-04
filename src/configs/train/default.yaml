@@ -1,0 +1,10 @@
+data_dir: data/processed/stage1
+epochs: 100
+lr: 3.0e-3
+lr_final: 3.0e-4          # cosine decay to this
+lambda: 0.1               # APHYNITY penalty weight; run again with 0 for RQ1
+train_stride: 3           # use every 3rd sample (30 s) for training integration
+grad_clip: 1.0
+val_every: 5
+seed: 0
+run_dir: weights

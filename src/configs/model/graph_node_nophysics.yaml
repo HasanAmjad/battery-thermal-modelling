@@ -1,0 +1,5 @@
+name: graph_node_nophysics
+physics: false
+learned: true
+use_graph: true
+hidden: 64
