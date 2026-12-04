@@ -1,0 +1,17 @@
+data_dir: data/processed/stage1
+model:
+  learned: false
+  name: physics_only
+  physics: true
+name: physics_only
+train:
+  data_dir: data/processed/stage1
+  epochs: 100
+  grad_clip: 1.0
+  lambda: 0.1
+  lr: 0.003
+  lr_final: 0.0003
+  run_dir: experiments/runs
+  seed: 0
+  train_stride: 3
+  val_every: 5

@@ -1,0 +1,20 @@
+data_dir: data/processed/stage1
+model:
+  hidden: 32
+  learn_physics_params: false
+  learned: true
+  name: hybrid
+  physics: true
+  use_graph: true
+name: hybrid_lam0
+train:
+  data_dir: data/processed/stage1
+  epochs: 100
+  grad_clip: 1.0
+  lambda: 0.0
+  lr: 0.003
+  lr_final: 0.0003
+  run_dir: experiments/runs
+  seed: 0
+  train_stride: 3
+  val_every: 5
